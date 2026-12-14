@@ -15,9 +15,10 @@ Gameplay clip: [media/gameplay.mp4](media/gameplay.mp4)
 | Steer | ← → or A D | ◀ ▶ buttons |
 | Gas | ↑ or W | ▲ button |
 | Brake / reverse | ↓ or S | ■ button |
+| Pick car color (menu) | ← → | Tap a color |
 | Start / restart | Space or Enter | Start button |
 
-Your best race time is saved in your browser.
+Pick from 8 paint colors in the garage before each race. Your color and best race time are saved in your browser.
 
 ## Run it locally
 
