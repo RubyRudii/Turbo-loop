@@ -2,7 +2,7 @@
 
 A simple top-down arcade racer that runs in your browser. Race three rival cars over three laps — stay on the asphalt, the grass slows you down.
 
-**▶ Play it:** https://OWNER.github.io/turbo-loop/
+**▶ Play it:** https://rubyrudii.github.io/turbo-loop/
 
 ![Turbo Loop gameplay](media/screenshot.jpg)
 
